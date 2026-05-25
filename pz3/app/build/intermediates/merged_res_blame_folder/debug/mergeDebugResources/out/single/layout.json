@@ -1,0 +1,26 @@
+[
+    {
+        "merged": "com.example.pz3.app-mergeDebugResources-33:/layout/activity_calendar.xml",
+        "source": "com.example.pz3.app-main-36:/layout/activity_calendar.xml"
+    },
+    {
+        "merged": "D:\\GradleHome\\daemon\\9.0.0\\com.example.pz3.app-mergeDebugResources-33:\\layout\\activity_calendar.xml",
+        "source": "D:\\GradleHome\\daemon\\9.0.0\\com.example.pz3.app-main-36:\\layout\\activity_calendar.xml"
+    },
+    {
+        "merged": "D:\\GradleHome\\daemon\\9.0.0\\com.example.pz3.app-mergeDebugResources-33:\\layout\\activity_main.xml",
+        "source": "D:\\GradleHome\\daemon\\9.0.0\\com.example.pz3.app-main-36:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "D:\\GradleHome\\daemon\\9.0.0\\com.example.pz3.app-mergeDebugResources-33:\\layout\\calendar_day.xml",
+        "source": "D:\\GradleHome\\daemon\\9.0.0\\com.example.pz3.app-main-36:\\layout\\calendar_day.xml"
+    },
+    {
+        "merged": "com.example.pz3.app-mergeDebugResources-33:/layout/calendar_day.xml",
+        "source": "com.example.pz3.app-main-36:/layout/calendar_day.xml"
+    },
+    {
+        "merged": "D:\\GradleHome\\daemon\\9.0.0\\com.example.pz3.app-mergeDebugResources-33:\\layout\\activity_sum.xml",
+        "source": "D:\\GradleHome\\daemon\\9.0.0\\com.example.pz3.app-main-36:\\layout\\activity_sum.xml"
+    }
+]

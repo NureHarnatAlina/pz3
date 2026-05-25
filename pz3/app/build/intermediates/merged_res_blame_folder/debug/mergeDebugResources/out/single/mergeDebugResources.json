@@ -1,0 +1,34 @@
+[
+    {
+        "merged": "D:\\GradleHome\\daemon\\9.0.0\\com.example.pz3.app-debug-34:\\drawable_bg_selected_day.xml.flat",
+        "source": "D:\\GradleHome\\daemon\\9.0.0\\com.example.pz3.app-main-36:\\drawable\\bg_selected_day.xml"
+    },
+    {
+        "merged": "D:\\GradleHome\\daemon\\9.0.0\\com.example.pz3.app-debug-34:\\layout_activity_calendar.xml.flat",
+        "source": "D:\\GradleHome\\daemon\\9.0.0\\com.example.pz3.app-main-36:\\layout\\activity_calendar.xml"
+    },
+    {
+        "merged": "D:\\GradleHome\\daemon\\9.0.0\\com.example.pz3.app-debug-34:\\layout_activity_sum.xml.flat",
+        "source": "D:\\GradleHome\\daemon\\9.0.0\\com.example.pz3.app-main-36:\\layout\\activity_sum.xml"
+    },
+    {
+        "merged": "D:\\GradleHome\\daemon\\9.0.0\\com.example.pz3.app-debug-34:\\layout_activity_main.xml.flat",
+        "source": "D:\\GradleHome\\daemon\\9.0.0\\com.example.pz3.app-main-36:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "com.example.pz3.app-debug-34:/layout_calendar_day.xml.flat",
+        "source": "com.example.pz3.app-main-36:/layout/calendar_day.xml"
+    },
+    {
+        "merged": "com.example.pz3.app-debug-34:/layout_activity_calendar.xml.flat",
+        "source": "com.example.pz3.app-main-36:/layout/activity_calendar.xml"
+    },
+    {
+        "merged": "D:\\GradleHome\\daemon\\9.0.0\\com.example.pz3.app-debug-34:\\layout_calendar_day.xml.flat",
+        "source": "D:\\GradleHome\\daemon\\9.0.0\\com.example.pz3.app-main-36:\\layout\\calendar_day.xml"
+    },
+    {
+        "merged": "D:\\GradleHome\\daemon\\9.0.0\\com.example.pz3.app-debug-34:\\drawable_event_dot.xml.flat",
+        "source": "D:\\GradleHome\\daemon\\9.0.0\\com.example.pz3.app-main-36:\\drawable\\event_dot.xml"
+    }
+]

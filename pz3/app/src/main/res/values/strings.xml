@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">Практичне завдання 3</string>
+
+    <string name="menu_title">Оберіть завдання</string>
+    <string name="menu_sum">Сума двох чисел</string>
+    <string name="menu_calendar">Календар подій</string>
+
+    <string name="hint_first">Перше число</string>
+    <string name="hint_second">Друге число</string>
+    <string name="btn_sum">Обчислити суму</string>
+    <string name="result_placeholder">Результат з\'явиться тут</string>
+    <string name="error_empty">Введіть обидва числа</string>
+    <string name="error_format">Некоректне число</string>
+
+    <string name="hint_event">Опис події</string>
+    <string name="btn_add">Додати подію</string>
+    <string name="events_for">Події на %1$s</string>
+    <string name="no_events">На цю дату подій немає</string>
+    <string name="error_event_empty">Введіть опис події</string>
+</resources>
